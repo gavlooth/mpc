@@ -1,4 +1,6 @@
-Licensed Under BSD
+BSD 2-Clause FreeBSD License
+
+SPDX-License-Identifier: BSD-2-Clause-FreeBSD
 
 Copyright (c) 2013, Daniel Holden
 All rights reserved.
